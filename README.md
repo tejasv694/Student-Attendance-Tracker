@@ -2,7 +2,7 @@
 
 > Automatically process daily student attendance from CSV, score risk levels, email parents, and generate an interactive 5-tab HTML dashboard. Runs every weekday at 17:30 with no manual input.
 
-**Published on the [n8n Creator Hub](https://n8n.io/creators/tmakkar/) by Tejasv Makkar.**
+**Published on the [n8n Creator Hub](https://n8n.io/workflows/14068-track-student-attendance-from-csv-email-parents-and-build-an-html-dashboard/) by Tejasv Makkar.**
 
 ---
 
@@ -20,7 +20,7 @@
 
 ## Architecture
 
-![ClassPulse Architecture](./architecture.png)
+![ClassPulse Architecture](./Architecture.png)
 
 ---
 
@@ -130,7 +130,7 @@ Additional metrics computed per student:
 ## Template
 
 Use directly from n8n Creator Hub:
-👉 [View on n8n Creator Hub](https://n8n.io/creators/tmakkar/)
+👉 [View on n8n Creator Hub](https://n8n.io/workflows/14068-track-student-attendance-from-csv-email-parents-and-build-an-html-dashboard/)
 
 ---
 
